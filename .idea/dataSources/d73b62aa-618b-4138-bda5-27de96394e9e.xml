@@ -22,6 +22,8 @@
     <schema id="15" parent="1" name="13"/>
     <schema id="16" parent="1" name="14"/>
     <schema id="17" parent="1" name="15"/>
-    <collection id="18" parent="2" name="order:counter:20251107"/>
+    <collection id="18" parent="2" name="captcha:9FD82278B7E9115BA3D5E0C179B5816C"/>
+    <collection id="19" parent="2" name="captcha:B3B5D193D2E00CDB9F520CEE2C83B768"/>
+    <collection id="20" parent="2" name="captcha:EC1211C1CA7CFF6E416F0A1A0CD80E9B"/>
   </database-model>
 </dataSource>

@@ -57,7 +57,7 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
                     SecurityContextHolder.getContext().setAuthentication(authenticationToken);
                 }
             }catch (Exception e){
-                throw new BusException(CodeEnum.CAPTCHA_ISNULL);
+                throw new BusException(CodeEnum.UNAUTHORIZED);
             }
         }
         filterChain.doFilter(request, response);

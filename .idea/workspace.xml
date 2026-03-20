@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b0c93672-4131-4f63-ba82-bfc2b3fe9739" name="Changes" comment="" />
+    <list default="true" id="b0c93672-4131-4f63-ba82-bfc2b3fe9739" name="Changes" comment="Changes">
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/d73b62aa-618b-4138-bda5-27de96394e9e.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/d73b62aa-618b-4138-bda5-27de96394e9e.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_main/src/test/java/com/itbaizhan/farm_main/FarmMainApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/farm_main/src/test/java/com/itbaizhan/farm_main/FarmMainApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_system/src/main/java/com/itbaizhan/farm_system/security/JwtAuthenticationFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/farm_system/src/main/java/com/itbaizhan/farm_system/security/JwtAuthenticationFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_warehousing/src/test/java/com/itbaizhan/farm_warehousing/FarmWarehousingApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/farm_warehousing/src/test/java/com/itbaizhan/farm_warehousing/FarmWarehousingApplicationTests.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -44,6 +51,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "JUnit.FarmMainApplicationTests.contextLoads.executor": "Run",
+    "JUnit.FarmMainApplicationTests.generatePassword.executor": "Debug",
     "JUnit.FarmWarehousingApplicationTests.contextLoads.executor": "Run",
     "Maven.farm [clean].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -120,6 +128,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="FarmMainApplicationTests.generatePassword" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="farm_main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.itbaizhan.farm_main.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.itbaizhan.farm_main" />
+      <option name="MAIN_CLASS_NAME" value="com.itbaizhan.farm_main.FarmMainApplicationTests" />
+      <option name="METHOD_NAME" value="generatePassword" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="FarmWarehousingApplicationTests.contextLoads" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="farm_warehousing" />
       <extension name="coverage">
@@ -155,6 +179,7 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="JUnit.FarmMainApplicationTests.generatePassword" />
       <item itemvalue="JUnit.FarmMainApplicationTests.contextLoads" />
       <item itemvalue="JUnit.FarmWarehousingApplicationTests.contextLoads" />
       <item itemvalue="Spring Boot.FarmPlantApplication" />
@@ -162,6 +187,7 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.FarmMainApplicationTests.generatePassword" />
         <item itemvalue="JUnit.FarmMainApplicationTests.contextLoads" />
         <item itemvalue="JUnit.FarmWarehousingApplicationTests.contextLoads" />
       </list>
@@ -203,8 +229,17 @@
       <workItem from="1763363133930" duration="32567000" />
       <workItem from="1763953479277" duration="44393000" />
       <workItem from="1773728406432" duration="2406000" />
-      <workItem from="1773996980474" duration="2684000" />
+      <workItem from="1773996980474" duration="5445000" />
     </task>
+    <task id="LOCAL-00001" summary="Changes">
+      <option name="closed" value="true" />
+      <created>1774010210239</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774010210239</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -220,6 +255,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Changes" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
