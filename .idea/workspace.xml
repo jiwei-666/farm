@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b0c93672-4131-4f63-ba82-bfc2b3fe9739" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/project/farm_project/farm" value="33zh5XqSpWdobeJY4jW1jERk8s9" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="AnnotationType" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="33zh5XqSpWdobeJY4jW1jERk8s9" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.FarmMainApplicationTests.contextLoads.executor": "Run",
+    "JUnit.FarmWarehousingApplicationTests.contextLoads.executor": "Run",
+    "Maven.farm [clean].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Spring Boot.FarmMainApplication.executor": "Run",
+    "git-widget-placeholder": "master",
+    "jdk.selected.JAVA_MODULE": "24",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "F:/farm",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.36723164",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql_aurora_aws",
+      "redis"
+    ]
+  }
+}]]></component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.itbaizhan.farm_warehousing.service" />
+      <recent name="com.itbaizhan.farm_system.service" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.itbaizhan.farm_plant.controller" />
+      <recent name="com.itbaizhan.farm_plant.service" />
+      <recent name="com.itbaizhan.farm_plant.mapper" />
+      <recent name="com.itbaizhan.farm_warehousing.controller" />
+      <recent name="com.itbaizhan.farm_system.security" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.FarmMainApplication">
+    <configuration name="FarmMainApplicationTests.contextLoads" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="farm_main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.itbaizhan.farm_main.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.itbaizhan.farm_main" />
+      <option name="MAIN_CLASS_NAME" value="com.itbaizhan.farm_main.FarmMainApplicationTests" />
+      <option name="METHOD_NAME" value="contextLoads" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FarmWarehousingApplicationTests.contextLoads" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="farm_warehousing" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.itbaizhan.farm_warehousing.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.itbaizhan.farm_warehousing" />
+      <option name="MAIN_CLASS_NAME" value="com.itbaizhan.farm_warehousing.FarmWarehousingApplicationTests" />
+      <option name="METHOD_NAME" value="contextLoads" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FarmMainApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" activateToolWindowBeforeRun="false" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="24" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="INCLUDE_PROVIDED_SCOPE" value="false" />
+      <module name="farm_main" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.itbaizhan.farm_main.FarmMainApplication" />
+      <option name="VM_PARAMETERS" value="-XX:+DisableAttachMechanism" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FarmPlantApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="farm_plant" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.itbaizhan.farm_plant.FarmPlantApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.FarmMainApplicationTests.contextLoads" />
+      <item itemvalue="JUnit.FarmWarehousingApplicationTests.contextLoads" />
+      <item itemvalue="Spring Boot.FarmPlantApplication" />
+      <item itemvalue="Spring Boot.FarmMainApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.FarmMainApplicationTests.contextLoads" />
+        <item itemvalue="JUnit.FarmWarehousingApplicationTests.contextLoads" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.28774.11" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.28774.11" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b0c93672-4131-4f63-ba82-bfc2b3fe9739" name="Changes" comment="" />
+      <created>1760325625152</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760325625152</updated>
+      <workItem from="1760325626148" duration="19841000" />
+      <workItem from="1760586543890" duration="4395000" />
+      <workItem from="1760926756498" duration="12087000" />
+      <workItem from="1761033009192" duration="109000" />
+      <workItem from="1761033128478" duration="390000" />
+      <workItem from="1761033529574" duration="716000" />
+      <workItem from="1761034262863" duration="2118000" />
+      <workItem from="1761102184493" duration="49042000" />
+      <workItem from="1762139006022" duration="6890000" />
+      <workItem from="1762227946767" duration="22516000" />
+      <workItem from="1762743861858" duration="32639000" />
+      <workItem from="1763019877902" duration="1911000" />
+      <workItem from="1763022570039" duration="6729000" />
+      <workItem from="1763090739909" duration="349000" />
+      <workItem from="1763091305903" duration="42000" />
+      <workItem from="1763091552538" duration="9295000" />
+      <workItem from="1763361896070" duration="1017000" />
+      <workItem from="1763363133930" duration="32567000" />
+      <workItem from="1763953479277" duration="44393000" />
+      <workItem from="1773728406432" duration="2406000" />
+      <workItem from="1773996980474" duration="2684000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/farm_plant/src/main/java/com/itbaizhan/farm_plant/service/TaskService.java</url>
+          <line>169</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="SpringBootApplicationConfigurationType">
+        <watch expression="checkOrder" />
+      </configuration>
+    </watches-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
