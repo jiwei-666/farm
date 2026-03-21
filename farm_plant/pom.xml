@@ -13,7 +13,7 @@
     <name>farm_plant</name>
     <description>farm_plant</description>
     <properties>
-        <java.version>24</java.version>
+        <java.version>17</java.version>
     </properties>
     <dependencies>
         <dependency>

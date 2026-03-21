@@ -14,7 +14,7 @@
     <name>farm_common</name>
     <description>farm_common</description>
     <properties>
-        <java.version>24</java.version>
+        <java.version>17</java.version>
     </properties>
     <dependencies>
         <dependency>

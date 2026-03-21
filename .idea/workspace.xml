@@ -5,12 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b0c93672-4131-4f63-ba82-bfc2b3fe9739" name="Changes" comment="Changes">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources/d73b62aa-618b-4138-bda5-27de96394e9e.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/d73b62aa-618b-4138-bda5-27de96394e9e.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/farm_main/src/test/java/com/itbaizhan/farm_main/FarmMainApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/farm_main/src/test/java/com/itbaizhan/farm_main/FarmMainApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/farm_system/src/main/java/com/itbaizhan/farm_system/security/JwtAuthenticationFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/farm_system/src/main/java/com/itbaizhan/farm_system/security/JwtAuthenticationFilter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/farm_warehousing/src/test/java/com/itbaizhan/farm_warehousing/FarmWarehousingApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/farm_warehousing/src/test/java/com/itbaizhan/farm_warehousing/FarmWarehousingApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/farm_common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_main/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/farm_main/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_plant/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/farm_plant/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_system/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/farm_system/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/farm_warehousing/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/farm_warehousing/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,44 +51,47 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "JUnit.FarmMainApplicationTests.contextLoads.executor": "Run",
-    "JUnit.FarmMainApplicationTests.generatePassword.executor": "Debug",
-    "JUnit.FarmWarehousingApplicationTests.contextLoads.executor": "Run",
-    "Maven.farm [clean].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "Spring Boot.FarmMainApplication.executor": "Run",
-    "git-widget-placeholder": "master",
-    "jdk.selected.JAVA_MODULE": "24",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "F:/farm",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.36723164",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "run.configurations.included.in.services": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.FarmMainApplicationTests.contextLoads.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.FarmMainApplicationTests.generatePassword.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.FarmWarehousingApplicationTests.contextLoads.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.farm [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.farm [install].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.FarmMainApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;24&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/farm&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.36723164&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.runner&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql_aurora_aws",
-      "redis"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql_aurora_aws&quot;,
+      &quot;redis&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
@@ -229,7 +235,9 @@
       <workItem from="1763363133930" duration="32567000" />
       <workItem from="1763953479277" duration="44393000" />
       <workItem from="1773728406432" duration="2406000" />
-      <workItem from="1773996980474" duration="5445000" />
+      <workItem from="1773996980474" duration="8886000" />
+      <workItem from="1774076319072" duration="2301000" />
+      <workItem from="1774085182596" duration="5254000" />
     </task>
     <task id="LOCAL-00001" summary="Changes">
       <option name="closed" value="true" />
@@ -239,7 +247,15 @@
       <option name="project" value="LOCAL" />
       <updated>1774010210239</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Changes">
+      <option name="closed" value="true" />
+      <created>1774013415659</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1774013415659</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
